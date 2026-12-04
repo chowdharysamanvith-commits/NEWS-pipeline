@@ -11,10 +11,6 @@
     "name": "Statnews",
     "reason": "extract_fn returned 0 articles after scrolling"
   },
-  "drug-dev.com": {
-    "name": "Drug-dev",
-    "reason": "0 articles in last 7 days"
-  },
   "drugdiscoverytrends.com": {
     "name": "Drugdiscoverytrends",
     "reason": "extract_fn returned 0 articles after scrolling"
@@ -22,10 +18,6 @@
   "healio.com": {
     "name": "Healio",
     "reason": "extract_fn returned 0 articles after scrolling"
-  },
-  "lifescienceleader.com": {
-    "name": "Lifescienceleader",
-    "reason": "0 articles in last 7 days"
   },
   "pharmabiz.com": {
     "name": "Pharmabiz",
