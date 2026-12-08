@@ -19,6 +19,10 @@
     "name": "Healio",
     "reason": "extract_fn returned 0 articles after scrolling"
   },
+  "labiotech.eu": {
+    "name": "Labiotech",
+    "reason": "0 articles in last 7 days"
+  },
   "pharmabiz.com": {
     "name": "Pharmabiz",
     "reason": "0 articles in last 7 days"
