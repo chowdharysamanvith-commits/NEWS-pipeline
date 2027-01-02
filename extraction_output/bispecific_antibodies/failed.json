@@ -1,8 +1,4 @@
 {
-  "the-scientist.com": {
-    "name": "The-scientist",
-    "error": "Cloudflare wall on search results page \u2014 stealth bypass insufficient"
-  },
   "weizmann.ac.il": {
     "name": "Weizmann",
     "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
@@ -11,8 +7,12 @@
     "name": "Www",
     "error": "Cloudflare wall on search results page \u2014 stealth bypass insufficient"
   },
-  "drugdiscoverynews.com": {
-    "name": "Drugdiscoverynews",
+  "asia.nikkei.com": {
+    "name": "Asia",
+    "error": "Cloudflare wall on search results page \u2014 stealth bypass insufficient"
+  },
+  "fiercebiotech.com": {
+    "name": "Fiercebiotech",
     "error": "Cloudflare wall on search results page \u2014 stealth bypass insufficient"
   }
 }
